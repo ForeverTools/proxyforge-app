@@ -13,7 +13,7 @@ A fast desktop **proxy scraper + checker** for Windows & macOS. No account, no c
 [![Website](https://img.shields.io/badge/proxyforge.dev-0a0b0d?style=for-the-badge)](https://proxyforge.dev/gh)
 
 ![Windows & macOS](https://img.shields.io/badge/Windows%20%26%20macOS-0a0b0d?style=flat-square&logo=windows11&logoColor=38d6ff)
-![Version](https://img.shields.io/badge/version-0.1.10-38d6ff?style=flat-square)
+[![Latest release](https://img.shields.io/github/v/release/ForeverTools/proxyforge-app?style=flat-square&color=38d6ff&label=download)](https://github.com/ForeverTools/proxyforge-app/releases/latest)
 ![Price](https://img.shields.io/badge/free%20demo%20·%20%2429%20once-no%20subscription-38d6ff?style=flat-square)
 ![No account](https://img.shields.io/badge/no%20account%20·%20no%20card-2b6f7a?style=flat-square)
 
@@ -76,6 +76,8 @@ Free proxy lists are stale on arrival, and legacy harvesters dump thousands of m
 |---|---|---|
 | **Windows** | `.exe` · 64-bit · ~26 MB single binary | First launch may show *"Windows protected your PC"* → **More info → Run anyway**. Not code-signed yet; scan it on [VirusTotal](https://www.virustotal.com/) if you like. |
 | **macOS** | `.zip` · universal (Apple Silicon + Intel) · manual install | One quick first-launch step (Gatekeeper), then you're scanning. See the [macOS install guide](https://proxyforge.dev/mac.html). |
+
+**Prefer GitHub?** The exact same production builds are mirrored on **[Releases](https://github.com/ForeverTools/proxyforge-app/releases/latest)** — download `ProxyForge.exe` or `ProxyForge-mac.zip` directly.
 
 No account. No card. No telemetry.
 
