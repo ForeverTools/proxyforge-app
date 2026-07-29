@@ -99,7 +99,7 @@ The demo isn't crippled — **it's the real engine.** The free tier reveals the 
 | Antidetect export (Dolphin / AdsPower / GoLogin) | — | ✓ |
 | Multi-target testing | — | ✓ |
 
-**Pro is a one-off `$29`** — pay once with crypto (BTC / ETH / SOL / USDT) or take the free offer path. **No subscription.** The unlock is device-bound and movable between your machines.
+**Pro is a one-off `$29`** — pay once with crypto (BTC / ETH / SOL / USDT). **No subscription.** The unlock is device-bound and movable between your machines.
 
 ---
 
@@ -124,9 +124,9 @@ A separate server continuously scrapes, tests and ranks public proxy sources, th
 </details>
 
 <details>
-<summary><b>Why crypto (or an offer)? Can I pay with a card?</b></summary>
+<summary><b>Why crypto? Can I pay with a card?</b></summary>
 
-No cards by design — they bring chargebacks, fraud fees and stored payment data. BTC / ETH / SOL / USDT is confirmed on-chain and the unlock issues automatically. Or take the free offer path instead.
+No cards by design — they bring chargebacks, fraud fees and stored payment data. BTC / ETH / SOL / USDT is confirmed on-chain and the unlock issues automatically.
 </details>
 
 <details>
